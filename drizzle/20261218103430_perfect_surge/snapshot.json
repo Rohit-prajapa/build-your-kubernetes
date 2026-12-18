@@ -1,0 +1,38 @@
+{
+  "type": "diff",
+  "version": "10",
+  "dialect": "postgres",
+  "id": "ddfbae8c-91a7-44ed-84f3-dcd130968026",
+  "prevIds": [
+    "d9a3f029-0aa2-45e6-87a7-eb49fc26be1f"
+  ],
+  "footprints": [
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "job",
+        "state"
+      ],
+      "writes": [
+        "s|colprop|public.job.state.default"
+      ],
+      "reads": [
+        "n|tbl|public.job",
+        "n|sch|public",
+        "n|col|public.job.state"
+      ],
+      "sqlHash": "29cd2881a0f7e36a"
+    }
+  ],
+  "deltas": [
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"job\",\"state\"]",
+      "set": {
+        "default": "'pending'"
+      }
+    }
+  ]
+}

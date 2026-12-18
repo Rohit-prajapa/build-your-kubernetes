@@ -1,0 +1,1 @@
+ALTER TABLE "job" ALTER COLUMN "state" SET DEFAULT 'pending';
